@@ -10,7 +10,7 @@
     "./tokens.css": "./src/tokens.css"
   },
   "scripts": {
-    "build": "tsc --noEmit",
+    "build": "node init && tsc --noEmit",
     "test": "node --test tests/*.test.ts"
   },
   "devDependencies": {

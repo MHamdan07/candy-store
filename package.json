@@ -4,14 +4,16 @@
   "private": true,
   "description": "Candi Super Store - B2B Wholesale Distribution Platform for FMCG and Confectionery",
   "scripts": {
-    "dev:admin": "pnpm --filter @candi/admin-web dev",
-    "dev:customer": "pnpm --filter @candi/customer-web dev",
-    "dev:mobile": "pnpm --filter @candi/customer-mobile dev",
-    "build": "pnpm --filter \"@candi/*\" build",
+    "dev:admin": "node init && pnpm --filter @candi/admin-web dev",
+    "dev:customer": "node init && pnpm --filter @candi/customer-web dev",
+    "dev:mobile": "node init && pnpm --filter @candi/customer-mobile dev",
+    "build": "node init && pnpm --filter \"@candi/*\" build",
     "test": "pnpm --filter \"@candi/*\" test",
     "lint": "pnpm --filter \"@candi/*\" lint"
   },
   "devDependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "typescript": "^5.7.3"
   },
   "packageManager": "pnpm@10.13.1"

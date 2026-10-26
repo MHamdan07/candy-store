@@ -9,7 +9,7 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "build": "tsc --noEmit"
+    "build": "node init && tsc --noEmit"
   },
   "devDependencies": {
     "typescript": "^5.7.3"
